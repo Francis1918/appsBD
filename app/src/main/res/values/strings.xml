@@ -1,3 +1,11 @@
 <resources>
     <string name="app_name">RoomDB</string>
+    <string name="tasks_title">Mis tareas</string>
+    <string name="tasks_subtitle">Organiza tu día, una tarea a la vez.</string>
+    <string name="new_task">Nueva tarea</string>
+    <string name="task_details">Completa los datos para empezar.</string>
+    <string name="task_title_hint">Título de la tarea</string>
+    <string name="task_description_hint">Descripción</string>
+    <string name="save_task">Guardar tarea</string>
+    <string name="view_tasks">Consultar tareas</string>
 </resources>
