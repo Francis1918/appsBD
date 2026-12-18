@@ -1,6 +1,11 @@
 package com.example.roomdb.data
 import androidx.room.Entity
-@Entity(TableName -"Tarea")
-class Tarea {
+import androidx.room.PrimaryKey
 
-}
+@Entity(tableName = "tareas")
+data class Tarea(
+    @PrimaryKey(autoGenerate = true)
+    val id: Int = 0,
+    val titulo: String,
+    val descripcion: String
+)
